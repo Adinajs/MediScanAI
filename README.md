@@ -107,13 +107,4 @@ Once initialized, view the application interface in your local browser environme
 
 ---
 
-## 👥 Contributors & Authors
-
-- **Adina Saif Ullah** (Reg No: 01-135222-025) - BS IT 6B
-- **Zainab Khawar** (Reg No: 01-135222-019) - BS IT 6B
-- **Syeda Ammal Asim** (Reg No: 01-135222-086) - BS IT 6B
-
-**Submitted to:** Ma'am Farwa Kazmi (2025)
-
----
 *Disclaimer: MediScanAI is an AI-assisted diagnostic prototype built for educational and decision-support assistance. It does not replace professional clinical evaluation or the diagnostic validation of a certified radiologist.*
